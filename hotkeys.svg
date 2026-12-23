@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 166" width="960" height="166" role="img">
+<title>MyGo Music • Global Hotkeys</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#101c34"/><stop offset="1" stop-color="#12334a"/></linearGradient>
+  <linearGradient id="wave"><stop stop-color="#669eff"/><stop offset="1" stop-color="#67ead4"/></linearGradient>
+</defs>
+<rect width="960" height="166" rx="18" fill="url(#bg)"/>
+<path fill="none" stroke="url(#wave)" stroke-linecap="round" stroke-width="4" d="M22 81v4M30 81v4M38 80v6M46 78v10M54 76v14M62 71v24M70 76v14M78 71v24M86 75v16M94 65v36M102 66v34M110 69v28M118 68v30M126 76v14M134 58v50M142 60v46M150 45v76M158 60v46M166 65v36M174 57v52M182 59v48M190 38v90M198 61v44M206 58v50M214 72v22M222 66v34M230 59v48M238 65v36M246 63v40M254 77v12M262 72v22M270 75v16M278 74v18M286 77v12M294 80v6M302 80v6M662 81v4M670 78v10M678 77v12M686 71v24M694 73v20M702 74v18M710 71v24M718 71v24M726 56v54M734 65v36M742 59v48M750 72v22M758 63v40M766 50v66M774 51v64M782 42v82M790 70v26M798 57v52M806 65v36M814 51v64M822 54v58M830 67v32M838 68v30M846 77v12M854 65v36M862 68v30M870 65v36M878 72v22M886 76v14M894 73v20M902 76v14M910 75v16M918 80v6M926 80v6M934 81v4M942 81v4"/><rect x="322" y="49" width="86" height="76" rx="16" fill="#070e21" opacity=".58"/><rect x="322" y="44" width="86" height="76" rx="16" fill="#758ba7"/><rect x="322" y="40" width="86" height="74" rx="16" fill="#e9f0fd"/><rect x="423" y="49" width="114" height="76" rx="16" fill="#070e21" opacity=".58"/><rect x="423" y="44" width="114" height="76" rx="16" fill="#758ba7"/><rect x="423" y="40" width="114" height="74" rx="16" fill="#71ead4"/><rect x="552" y="49" width="86" height="76" rx="16" fill="#070e21" opacity=".58"/><rect x="552" y="44" width="86" height="76" rx="16" fill="#758ba7"/><rect x="552" y="40" width="86" height="74" rx="16" fill="#e9f0fd"/><g fill="#14263e" stroke="#14263e" stroke-width="3" stroke-linejoin="round">
+<path d="M377 66L360 77L377 88ZM353 65v24h1V65Z"/>
+<path d="M583 66L600 77L583 88ZM607 65v24h-1V65Z"/>
+<path d="M460 63L480 77L460 91ZM489 65h3v24h-3zM500 65h3v24h-3z"/>
+</g></svg>
