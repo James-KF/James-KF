@@ -1,4 +1,4 @@
-![James-KF · Data, Design, Engineering](./profile.svg)
+![James K. Foster · Data, Design, Engineering](./profile.svg)
 
 **数据分析与可视化　 ·　 产品设计　 ·　 软件开发**
 

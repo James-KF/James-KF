@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="208" viewBox="0 0 1080 208" role="img">
-<title>James-KF · Data, Design, Engineering</title>
+<title>James K. Foster · Data, Design, Engineering</title>
 <defs>
   <linearGradient id="night" x2="1" y2="0.25"><stop stop-color="#0F1929"/><stop offset="1" stop-color="#162D40"/></linearGradient>
   <linearGradient id="ink"><stop stop-color="#78A3EC" stop-opacity="0"/><stop offset=".32" stop-color="#84AAFF"/><stop offset=".74" stop-color="#7FDDDD"/><stop offset="1" stop-color="#9ABFF9"/></linearGradient>
@@ -49,6 +49,6 @@
 <path opacity="0.85" d="M360 180.0 C500 197.0 540 194.0 663 111.0 S820 -60.0 932 110.0 S1090 219.0 1190 70.0"/>
 </g>
 <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-<text x="46" y="110" font-weight="600" letter-spacing="-2.5" font-size="68" fill="#F7FAFF">James-KF</text>
+<text x="46" y="110" font-weight="600" letter-spacing="-2.5" font-size="56" fill="#F7FAFF">James K. Foster</text>
 <text x="50" y="153" font-size="15" letter-spacing="3" fill="#ACC6D9">DATA  /  DESIGN  /  ENGINEERING</text>
 </g></g></svg>
